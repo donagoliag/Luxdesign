@@ -73,6 +73,7 @@ header .right{
     display: flex;
     justify-content: space-between;
     align-items: flex-start;
+    position: relative;
 
 }
 
@@ -229,3 +230,260 @@ header .right{
    height: 3px;
    background-color: white;
 }
+
+.first .image .leabsol .milieu{
+    
+    height: 150px;
+    width: 400px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    justify-content: space-between;
+    padding : 10px 10px;
+    border-radius: 15px;
+    background-color: rgba(255, 255, 255, 0.5);
+    backdrop-filter: blur(30px);
+}
+
+.milieu .haut{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+
+.milieu .haut .gauche{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+}
+
+
+.milieu .haut .gauche .titre{
+    font-weight: 500;
+}
+
+
+.milieu .haut .gauche .sous-titre{
+    font-weight: 300;
+    font-size: 13px;
+}
+
+.milieu .haut .gauche .cta{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    font-size: 13px;
+}
+
+.milieu .haut .gauche .cta .shop{
+    padding: 2px 10px;
+    background-color: rgba(255, 255, 255, 0.5);
+    backdrop-filter: blur(30px);
+    border-radius: 15px;
+}
+
+.milieu .haut .gauche .cta .coeur{
+    padding: 2px 3px;
+    background-color: rgba(255, 255, 255, 0.5);
+    backdrop-filter: blur(30px);
+    border-radius: 15px;
+}
+
+.dfleche {
+    width: 100%;
+    height: 20%;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+}
+
+.dfleche .flechecontent{
+    /* background-color: white; */
+    display: flex;
+    justify-content: space-between;
+    /* padding: 2px 10px; */
+    gap: 0px;
+   /*  border-radius: 20px; */
+    width: 90px;
+    height: 30px;
+}
+
+.dfleche .flechecontent .droite{
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50%;
+    height: 100%;
+    border-radius: 20px 0px 0px 20px;
+}
+.dfleche .flechecontent .gauche{
+    background-color: rgba(150, 120, 86, 0.992);
+     display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: auto;
+    width: 50%; 
+    height: 100%;
+    border-radius: 0px 15px 15px 0px;
+}
+
+.first .image .milieu img{
+    width: 200px;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.leabsol{
+    position: absolute;
+    top:200px;
+    left: 800px;
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.second .content .thirdbloc img{
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+}
+
+.second{
+   
+    padding: 15px 100px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    width: 100%;
+}
+
+.second .content{
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    gap: 0;
+}
+
+.second .content .firstbloc{
+    width: 20%;
+    height: 150px;
+    font-weight: 500;
+    border-right: 1px solid rgba(69, 69, 69, 0.4);
+    padding-right: 20px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.second .content .secondbloc{
+    width: 50%;
+    padding: 30px 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 500;
+    font-size: 30px;
+    line-height: 40px;
+    border-right: 1px solid rgba(69, 69, 69, 0.4);
+}
+
+.second .content .thirdbloc{
+    height: 150px;
+    width: 30%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.second .content .thirdbloc .thirdblocimg{
+    height: 150px;
+    width: 150px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+
+.second .content .thirdbloc .extra{
+    background-color:#b99a6e;
+    height: 100%;
+    width: 225px;
+    padding: 20px 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 20px;
+    color: white;
+    
+}
+
+.second .content .thirdbloc .extra .photo{
+    width: 100%;
+    padding: 0px 0px;
+    display: flex;
+    justify-content:flex-start;
+    align-items: center;
+    position: relative;
+
+}
+
+.second .content .thirdbloc .extra .photo img{
+    width: 40px ;
+    height: 40px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid white;
+    position: absolute;
+    top: 0px;
+}
+
+.second .content .thirdbloc .extra .photo img:nth-child(1){
+    left: 0px;
+    z-index: 4;
+}
+
+.second .content .thirdbloc .extra .photo img:nth-child(2){
+    left: 30px;
+    z-index: 3;
+}
+
+.second .content .thirdbloc .extra .photo img:nth-child(3){
+    left: 60px;
+    z-index: 2;
+}
+
+.second .content .thirdbloc .extra .photo img:nth-child(4){
+    left: 90px;  /* ← 4ème image */
+    z-index: 1;
+}
+
+.second .content .thirdbloc .extra .chiffres{
+    width: 100%;
+    padding: 0px 0px;
+    display: flex;
+    justify-content:flex-start;
+    align-items: center;
+}
+
+.second .content .thirdbloc .extra .chiffres .dk{
+    font-size: 50px;
+}
+
+.second .content .thirdbloc .extra .chiffres .simple{
+    font-size: 13px;
+}
+
+.divide {
+    height: 100%;
+    width: 10px;
+    /* background-color: rgba(69, 69, 69, 0.4); */
+}
+
+
